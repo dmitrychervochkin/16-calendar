@@ -1,0 +1,39 @@
+.app {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 200px;
+    gap: 30px;
+    transition: background-color 0.3s;
+
+    &__actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        & p {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        &--btn {
+            cursor: pointer;
+            transition: color 0.2s;
+
+            &:hover {
+                color: rgb(201, 120, 228);
+            }
+        }
+    }
+    &.light-theme {
+        background-color: var(--light-bg);
+        color: var(--light-text-primary);
+    }
+    &.dark-theme {
+        background-color: var(--dark-bg);
+        color: var(--dark-text-primary);
+    }
+}

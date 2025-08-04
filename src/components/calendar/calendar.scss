@@ -1,0 +1,101 @@
+.calendar {
+    transition: background-color 0.3s, color 0.3s, border 0.3s;
+    border-radius: 12px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    &.light-theme {
+        border: 2px solid var(--light-stroke);
+        background-color: var(--light-calendar-bg);
+        color: var(--light-text-primary);
+    }
+    &.dark-theme {
+        border: 2px solid var(--dark-stroke);
+        background-color: var(--dark-calendar-bg);
+        color: var(--dark-text-primary);
+    }
+
+    &__header {
+        display: flex;
+        font-size: 24px;
+        font-weight: bold;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 15px;
+
+        &--actions {
+            display: flex;
+            gap: 20px;
+
+            & svg {
+                cursor: pointer;
+            }
+        }
+    }
+    &__main {
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 4px;
+        margin-top: 12px;
+        transition: border 0.3s;
+
+        &--cell {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 24px;
+
+            &.light-theme {
+                color: var(--light-text-secondary);
+
+                &.current {
+                    color: var(--light-text-selected);
+                    background-color: var(--light-selected-date);
+                }
+            }
+            &.dark-theme {
+                color: var(--dark-text-secondary);
+                &.current {
+                    color: var(--dark-text-selected);
+                    background-color: var(--dark-selected-date);
+                }
+            }
+
+            &:hover {
+                cursor: pointer;
+                transition: background-color 0.2s;
+            }
+        }
+        &:empty {
+            background-color: transparent;
+            border: none;
+        }
+
+        &.light-theme {
+            border-bottom: 3px solid #f7f7f7;
+        }
+        &.dark-theme {
+            border-bottom: 3px solid #313131;
+        }
+    }
+
+    &__footer {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        & div {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            & p {
+                color: #a2a2a2;
+            }
+        }
+    }
+}

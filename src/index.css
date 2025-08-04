@@ -1,0 +1,26 @@
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    --light-selected-date: #fb3f4a;
+    --light-text-selected: #ffffff;
+
+    --light-text-primary: #333333;
+    --light-text-secondary: #666666;
+    --light-calendar-bg: #ffffff;
+    --light-stroke: #ebebeb;
+    --light-bg: #e5e5e5;
+
+    --dark-selected-date: #589c5f;
+    --dark-text-selected: #ffffff;
+
+    --dark-text-primary: #ffffff;
+    --dark-text-secondary: #cccccc;
+    --dark-calendar-bg: #1e1f25;
+    --dark-stroke: #090a0c;
+    --dark-bg: #141414;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
